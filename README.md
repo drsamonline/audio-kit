@@ -2,8 +2,13 @@
 
 # audio-kit
 
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32)](LICENSE)
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="audio-kit — Synthesis, theory, patterns and notation for offline apps: ADSR envelopes, oscillator voices, filters, scales, chords, a pattern sequencer and staff layout." width="100%">
+</p>
+<!-- visual:end -->
 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32)](LICENSE)
 
 ![Screenshot](docs/shot.png)
 **Synthesis, theory, patterns and notation.** Zero dependencies, one file, no audio assets.
